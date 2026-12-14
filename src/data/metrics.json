@@ -32,7 +32,7 @@
     "forks": 0
   },
   "https://github.com/younissk/nanoBeard": {
-    "stars": 107,
+    "stars": 106,
     "forks": 13
   },
   "https://github.com/younissk/p5-projects": {
@@ -60,13 +60,13 @@
     "forks": 3
   },
   "https://huggingface.co/datasets/younissk/audio-text-embed-to-images": {
-    "downloads": 2576,
-    "downloadsMonth": 180,
+    "downloads": 2580,
+    "downloadsMonth": 141,
     "likes": 0
   },
   "https://huggingface.co/datasets/younissk/tool-calling-mix": {
-    "downloads": 3100,
-    "downloadsMonth": 224,
+    "downloads": 3134,
+    "downloadsMonth": 215,
     "likes": 4
   },
   "https://huggingface.co/younissk/DISCO-v0.1": {
@@ -75,19 +75,19 @@
     "likes": 0
   },
   "https://huggingface.co/younissk/Falcon-Twig-7B": {
-    "downloads": 115,
+    "downloads": 116,
     "downloadsMonth": 7,
     "likes": 0
   },
   "https://huggingface.co/younissk/nanoBeard-frigate-125M-GGUF": {
-    "downloads": 538,
-    "downloadsMonth": 27,
+    "downloads": 690,
+    "downloadsMonth": 177,
     "likes": 0
   },
   "https://huggingface.co/younissk/nanoBeard-frigate-360M-GGUF": {
-    "downloads": 1513,
-    "downloadsMonth": 45,
-    "likes": 6
+    "downloads": 1747,
+    "downloadsMonth": 258,
+    "likes": 7
   },
   "https://huggingface.co/younissk/nanoBeard-galleon-34M": {
     "downloads": 0,
@@ -95,19 +95,19 @@
     "likes": 0
   },
   "https://huggingface.co/younissk/nanoBeard-galleon-34M-GGUF": {
-    "downloads": 649,
-    "downloadsMonth": 21,
+    "downloads": 775,
+    "downloadsMonth": 146,
     "likes": 1
   },
   "https://huggingface.co/younissk/nanoBeard-sloop-14M": {
-    "downloads": 3589,
+    "downloads": 3594,
     "downloadsMonth": 49,
     "likes": 8
   },
   "https://huggingface.co/younissk/nanoBeard-sloop-14M-GGUF": {
-    "downloads": 617,
-    "downloadsMonth": 38,
+    "downloads": 694,
+    "downloadsMonth": 102,
     "likes": 1
   },
-  "syncedAt": "2026-12-07"
+  "syncedAt": "2026-12-14"
 }
