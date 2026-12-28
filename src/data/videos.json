@@ -1,5 +1,31 @@
 [
   {
+    "id": "BfLW6PM3MNw",
+    "title": "I learned Rust for AI",
+    "description": "I dont like using python for AI, so I learned Rust instead. AI kinda stole a lot of the enjoyment in coding, so this felt like a breath of fresh air.\n\n0:00 Intro\n0:23 the basics of Rust\n3:13 extras\n7:36 MCP server\n8:59 AI agents with Rig\n9:47 tools and macros\n11:34 graphs\n14:12 an inference engine\n15:35 an inference server\n17:41 Rant",
+    "publishedAt": "2026-12-28T22:40:46Z",
+    "thumbnails": {
+      "default": {
+        "url": "/thumbs/BfLW6PM3MNw-default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "/thumbs/BfLW6PM3MNw-medium.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "/thumbs/BfLW6PM3MNw-high.jpg",
+        "width": 480,
+        "height": 360
+      }
+    },
+    "duration": "PT19M43S",
+    "viewCount": 2,
+    "url": "https://www.youtube.com/watch?v=BfLW6PM3MNw"
+  },
+  {
     "id": "TMi4chYVcSY",
     "title": "I Built an AI that Runs on your Phone (no servers)",
     "description": "i made an ai app which runs my own models on your device without servers. i published it on the appstore, hope you enjoy it.\n\nhttps://younissk.github.io/nanoBeard/\nhttps://apps.apple.com/at/app/nanobeard/id6776172780?l=en-GB\nhttps://huggingface.co/younissk/models\n\n0:00 Intro\n0:36 The Plan\n1:33 Why Build the App First?\n4:44 Building the First App Version\n7:08 Improving the Dataset & Training\n13:18 Chatbot Tests\n14:59 Chinchilla Optimal\n17:31 125M vs 361M\n26:00 Scope Creep\n26:40 Submitting to app stores\n37:10 Marketing Plan\n38:27 Outro",
@@ -22,7 +48,7 @@
       }
     },
     "duration": "PT40M",
-    "viewCount": 28115,
+    "viewCount": 28116,
     "url": "https://www.youtube.com/watch?v=TMi4chYVcSY"
   },
   {
@@ -48,7 +74,7 @@
       }
     },
     "duration": "PT23M20S",
-    "viewCount": 212181,
+    "viewCount": 212282,
     "url": "https://www.youtube.com/watch?v=coDs1LWmAdI"
   },
   {
@@ -74,7 +100,7 @@
       }
     },
     "duration": "PT17M9S",
-    "viewCount": 20875,
+    "viewCount": 20882,
     "url": "https://www.youtube.com/watch?v=XGINo_KUqBg"
   },
   {
@@ -100,7 +126,7 @@
       }
     },
     "duration": "PT13M13S",
-    "viewCount": 686,
+    "viewCount": 688,
     "url": "https://www.youtube.com/watch?v=PSqLmpM0Gu4"
   },
   {
@@ -178,7 +204,7 @@
       }
     },
     "duration": "PT4M3S",
-    "viewCount": 670,
+    "viewCount": 671,
     "url": "https://www.youtube.com/watch?v=So3Xw-3FCH8"
   },
   {
@@ -204,7 +230,7 @@
       }
     },
     "duration": "PT5M18S",
-    "viewCount": 545,
+    "viewCount": 548,
     "url": "https://www.youtube.com/watch?v=SjPmlJQPz7E"
   },
   {
@@ -620,7 +646,7 @@
       }
     },
     "duration": "PT9M",
-    "viewCount": 4414,
+    "viewCount": 4418,
     "url": "https://www.youtube.com/watch?v=kcU9U7BYCOs"
   },
   {

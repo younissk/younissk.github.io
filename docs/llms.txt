@@ -52,8 +52,9 @@ Content is CC BY 4.0; code is MIT.
 
 ## Optional
 
-Video archive, 27 entries, newest first:
+Video archive, 28 entries, newest first:
 
+- [I learned Rust for AI](https://youniss.dev/videos/BfLW6PM3MNw/) — 2026-12-28
 - [I Built an AI that Runs on your Phone (no servers)](https://youniss.dev/videos/TMi4chYVcSY/) — 2026-06-27
 - [I Built My Own LLM Completely From Scratch (for pirates)](https://youniss.dev/videos/coDs1LWmAdI/) — 2026-05-17
 - [I Built My Own Programming Language](https://youniss.dev/videos/XGINo_KUqBg/) — 2026-04-29
@@ -68,8 +69,7 @@ Video archive, 27 entries, newest first:
 - [Protein Purification Basics (Clearly explained) | Bioanalytics](https://youniss.dev/videos/3rQrdkFbDSg/) — 2026-01-20
 - [Market Basket Analysis and Association Rules](https://youniss.dev/videos/ChXkBq2LCRQ/) — 2026-01-15
 - [Predictive Rule learning clearly explained (Data Mining)](https://youniss.dev/videos/BALIM--Jz0Q/) — 2026-01-08
-- [What is Subgroup Discovery? Data Mining Explained](https://youniss.dev/videos/MTP9DAS95cs/) — 2026-01-01
-- [...and 12 more](https://youniss.dev/videos/)
+- [...and 13 more](https://youniss.dev/videos/)
 
 - [RSS feed](https://youniss.dev/rss.xml) for the written work
 - [Sitemap](https://youniss.dev/sitemap-index.xml) for everything
