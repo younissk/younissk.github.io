@@ -54,7 +54,7 @@ Content is CC BY 4.0; code is MIT.
 
 Video archive, 28 entries, newest first:
 
-- [I learned Rust for AI](https://youniss.dev/videos/BfLW6PM3MNw/) — 2026-12-28
+- [I Learned Rust to Escape Python](https://youniss.dev/videos/BfLW6PM3MNw/) — 2026-12-28
 - [I Built an AI that Runs on your Phone (no servers)](https://youniss.dev/videos/TMi4chYVcSY/) — 2026-06-27
 - [I Built My Own LLM Completely From Scratch (for pirates)](https://youniss.dev/videos/coDs1LWmAdI/) — 2026-05-17
 - [I Built My Own Programming Language](https://youniss.dev/videos/XGINo_KUqBg/) — 2026-04-29

@@ -1,7 +1,7 @@
 [
   {
     "id": "BfLW6PM3MNw",
-    "title": "I learned Rust for AI",
+    "title": "I Learned Rust to Escape Python",
     "description": "I dont like using python for AI, so I learned Rust instead. AI kinda stole a lot of the enjoyment in coding, so this felt like a breath of fresh air.\n\n0:00 Intro\n0:23 the basics of Rust\n3:13 extras\n7:36 MCP server\n8:59 AI agents with Rig\n9:47 tools and macros\n11:34 graphs\n14:12 an inference engine\n15:35 an inference server\n17:41 Rant",
     "publishedAt": "2026-12-28T22:40:46Z",
     "thumbnails": {
@@ -22,7 +22,7 @@
       }
     },
     "duration": "PT19M43S",
-    "viewCount": 2,
+    "viewCount": 252,
     "url": "https://www.youtube.com/watch?v=BfLW6PM3MNw"
   },
   {
@@ -48,7 +48,7 @@
       }
     },
     "duration": "PT40M",
-    "viewCount": 28116,
+    "viewCount": 28120,
     "url": "https://www.youtube.com/watch?v=TMi4chYVcSY"
   },
   {
@@ -74,7 +74,7 @@
       }
     },
     "duration": "PT23M20S",
-    "viewCount": 212282,
+    "viewCount": 212375,
     "url": "https://www.youtube.com/watch?v=coDs1LWmAdI"
   },
   {
@@ -100,7 +100,7 @@
       }
     },
     "duration": "PT17M9S",
-    "viewCount": 20882,
+    "viewCount": 20885,
     "url": "https://www.youtube.com/watch?v=XGINo_KUqBg"
   },
   {
@@ -204,7 +204,7 @@
       }
     },
     "duration": "PT4M3S",
-    "viewCount": 671,
+    "viewCount": 673,
     "url": "https://www.youtube.com/watch?v=So3Xw-3FCH8"
   },
   {
@@ -386,7 +386,7 @@
       }
     },
     "duration": "PT9M54S",
-    "viewCount": 39,
+    "viewCount": 40,
     "url": "https://www.youtube.com/watch?v=BALIM--Jz0Q"
   },
   {
@@ -594,7 +594,7 @@
       }
     },
     "duration": "PT9M32S",
-    "viewCount": 220,
+    "viewCount": 221,
     "url": "https://www.youtube.com/watch?v=WqJVewQo-zI"
   },
   {
@@ -646,7 +646,7 @@
       }
     },
     "duration": "PT9M",
-    "viewCount": 4418,
+    "viewCount": 4420,
     "url": "https://www.youtube.com/watch?v=kcU9U7BYCOs"
   },
   {
